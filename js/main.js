@@ -324,37 +324,97 @@ function delay(ms) {
 
 
 
-async function processOrder(food) {
-    try {
-        console.log("Ожидайте...");
-        const mas = {
-            apple: 600,
-            carrot: 450,
-            potato: 300,
-            onion: 250
-        };
+// async function processOrder(food) {
+//     try {
+//         console.log("Ожидайте...");
+//         const mas = {
+//             apple: 600,
+//             carrot: 450,
+//             potato: 300,
+//             onion: 250
+//         };
 
-        const [cost, product, order] = await Promise.all([
-            delay(1000).then(() => {
-                if (food in mas) {
-                    return mas[food];
-                } else {
-                    throw  Error;
-                }
-            }),
-            delay(500).then(() => food),
-            delay(2000).then(() => `Заказ ${food} готов!`)
-        ]);
+//         const [cost, product, order] = await Promise.all([
+//             delay(1000).then(() => {
+//                 if (food in mas) {
+//                     return mas[food];
+//                 } else {
+//                     throw  Error;
+//                 }
+//             }),
+//             delay(500).then(() => food),
+//             delay(2000).then(() => `Заказ ${food} готов!`)
+//         ]);
 
-        console.log(`Товар: ${product}`);
-        console.log(`Цена: ${cost}`);
-        console.log(order);
-        
-        return { cost, product, order };
-        
-    } catch (error) {
-        console.log("Ошибка");}
-}
+//         console.log(`Товар: ${product}`);
+//         console.log(`Цена: ${cost}`);
+//         console.log(order);
+
+//         return { cost, product, order };
+
+//     } catch (error) {
+//         console.log("Ошибка");}
+// }
 
 // processOrder("apple");
-processOrder("burger");
+// processOrder("burger");
+
+// console.log("Fetch API");
+
+// async function getUsers() {
+//     try {
+//         const response = await fetch("https://jsonplaceholder.typicode.com/users");
+//         if (!response.ok) {
+//             throw new Error(`HTTP ошибка! Статус: ${response.status}`);
+//         }
+
+//         const users = await response.json();
+//         console.log("Первые 3 пользователя:");
+//         users.slice(0, 3).forEach((user) => {
+//             console.log(`- ${user.name} (${user.email})`);
+//         });
+//     } catch (error) {
+//         console.log("Ошибка при загрузке пользователей:", error.message);
+//     }
+// }
+// getUsers();
+
+// async function getUserById(id) {
+//   try {
+//     const response = await fetch(`https://jsonplaceholder.typicode.com/users/${id}`);
+//     const user = await response.json();
+//     console.log(`Пользователь #${id}:`);
+//     console.log(user.name);
+//     console.log(`Город: ${user.address.city}`);
+//     console.log(`Компания: ${user.company.name}`);
+//   } catch (error) {
+//     console.log("Ошибка:", error.message);
+//   }
+// }
+
+// getUserById(101);
+
+// async function createPost() {
+//   try {
+//     const newPost = {
+//       title: "Моя первая запись",
+//       body: "Это содержание моей первой записи в блоге",
+//       userId: 1,
+//     };
+//     const response = await fetch("https://jsonplaceholder.typicode.com/posts", {
+//       method: "POST",
+//       headers: {
+//         "Content-Type": "application/json",
+//       },
+//       body: JSON.stringify(newPost),
+//     });
+//     const createdPost = await response.json();
+//     console.log("Создана новая запись:");
+//     console.log("ID:", createdPost.id);
+//     console.log("Заголовок:", createdPost.title);
+//   } catch (error) {
+//     console.log("Ошибка при создании записи:", error.message);
+//   }
+// }
+
+// createPost();
