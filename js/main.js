@@ -363,7 +363,7 @@ function delay(ms) {
 
 // async function getUsers() {
 //     try {
-//         const response = await fetch("https://jsonplaceholder.typicode.com/users");
+//         const response = await fetch(" http://www.cbr.ru/DailyInfoWebServ/DailyInfo.asmx");
 //         if (!response.ok) {
 //             throw new Error(`HTTP ошибка! Статус: ${response.status}`);
 //         }
@@ -531,26 +531,26 @@ function delay(ms) {
 // const defaultLanguage = emptyResponse?.data?.user?.profile?.settings?.language ?? "en";
 // console.log("Язык по умолчанию:", defaultLanguage);
 
-const order = {
-    customer: {
-        name: "Иван",
-        shipping: {
-            payment: true,
-            cost: 1500
-        }
-    }
-};
+// const order = {
+//     customer: {
+//         name: "Иван",
+//         shipping: {
+//             payment: true,
+//             cost: 1500
+//         }
+//     }
+// };
 
-const optional = order?.customer?.shipping?.payment;
-const nullish = order?.customer?.shipping?.payment?.cost ?? false;
+// const optional = order?.customer?.shipping?.payment;
+// const nullish = order?.customer?.shipping?.payment?.cost ?? false;
 
-console.log(optional);
-console.log(nullish);
+// console.log(optional);
+// console.log(nullish);
 
-function displayOrder(data) {
-    console.log(`customer: ${data?.customer?.name ?? "неизвестно"}`);
-    console.log(`shipping: ${data?.customer?.shipping ?? "нет"}`);
-    console.log(`payment: ${data?.customer?.shipping?.payment ?? false}`);
-}
+// function displayOrder(data) {
+//     console.log(`customer: ${data?.customer?.name ?? "неизвестно"}`);
+//     console.log(`shipping: ${data?.customer?.shipping ?? "нет"}`);
+//     console.log(`payment: ${data?.customer?.shipping?.payment ?? false}`);
+// }
 
-displayOrder(order);
+// displayOrder(order);
