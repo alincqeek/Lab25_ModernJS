@@ -13,10 +13,12 @@ body {
   align-items: center;
   justify-content: center;
 }
+
 .container * {
   margin-top: 40px;
   height: 60px;
 }
+
 .container {
   display: flex;
   flex-direction: column;
@@ -77,9 +79,12 @@ button {
   border-radius: 45px;
   font-size: medium;
 }
+
 button:hover {
-  background-color: aliceblue;
+  background-color: #667eea60;
+  cursor: pointer;
 }
+
 #menu-valut {
   display: none;
   position: absolute;
@@ -87,10 +92,10 @@ button:hover {
   background: white;
   border-radius: 40px;
   width: 200px;
-  height: 300px;
+  height: 350px;
   left: 110%;
   font-size: 35px;
-  
+
 }
 
 #menu-valut.active {
@@ -106,7 +111,18 @@ button:hover {
   cursor: pointer;
   border-bottom: 1px solid #eee;
 }
+
 #menu-valut a {
   text-decoration: none;
-cursor: pointer;
+  cursor: pointer;
+}
+
+#dollar:hover,
+#euro:hover,
+#pounds:hover {
+  background-color: #667eea;
+  padding: 10px 20px;
+  transition: background-color 0.4s ease;
+  border-radius: 30px;
+  color: #eee;
 }
